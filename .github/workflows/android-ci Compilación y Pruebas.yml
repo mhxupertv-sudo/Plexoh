@@ -74,7 +74,7 @@ jobs:
 
       - name: Publicar reporte de pruebas fallidas
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-UnitTest-Reports-Debug
           path: |
@@ -139,7 +139,7 @@ jobs:
 
       - name: Publicar reporte de Robolectric
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-Robolectric-Reports-Debug
           path: |
@@ -224,7 +224,7 @@ jobs:
 
       - name: Subir reporte de Android Lint
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-Lint-Report-Debug
           path: |
@@ -251,7 +251,7 @@ jobs:
 
       - name: Subir reportes de detekt, ktlint y kover
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-StaticAnalysis-And-Coverage
           path: |
@@ -326,7 +326,7 @@ jobs:
           ls -la debug-assets/
 
       - name: Guardar APK Debug
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-Debug-APK
           path: debug-assets/*.apk
@@ -421,7 +421,7 @@ jobs:
 
       - name: Subir APK Release como artefacto
         if: steps.signing.outputs.ready == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Plexoh-Release-APKs
           path: release-assets/*.apk
