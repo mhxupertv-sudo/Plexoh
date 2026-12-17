@@ -41,7 +41,7 @@ jobs:
     if: github.event_name == 'pull_request' || inputs.tarea == 'pruebas-unitarias' || inputs.tarea == 'todo-completo'
     steps:
       - name: Descargar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Java 21
         uses: actions/setup-java@v5
@@ -106,7 +106,7 @@ jobs:
     if: inputs.tarea == 'pruebas-robolectric' || inputs.tarea == 'todo-completo'
     steps:
       - name: Descargar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Java 21
         uses: actions/setup-java@v5
@@ -171,7 +171,7 @@ jobs:
     if: github.event_name == 'pull_request' || inputs.tarea == 'lint-y-analisis-estatico' || inputs.tarea == 'todo-completo'
     steps:
       - name: Descargar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Java 21
         uses: actions/setup-java@v5
@@ -300,7 +300,7 @@ jobs:
     if: github.event_name == 'pull_request' || inputs.tarea == 'apk-debug' || inputs.tarea == 'todo-completo'
     steps:
       - name: Descargar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Java 21
         uses: actions/setup-java@v5
@@ -353,7 +353,7 @@ jobs:
     if: inputs.tarea == 'apk-release' || inputs.tarea == 'todo-completo'
     steps:
       - name: Descargar codigo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Java 21
         uses: actions/setup-java@v5
